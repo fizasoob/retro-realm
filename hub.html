@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Retro Realm's classic games by decade.">
+  <title>Retro Realm | Retro Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="top-strip">THE RETRO HUB - GAME VAULT OPEN</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="assets/retro-logo.png" alt="Retro Realm pixel art logo">
+      </a>
+
+      <div>
+        <p class="eyebrow">THE GAME VAULT</p>
+        <h1>Retro Hub</h1>
+        <p class="tagline">A quick tour through legendary games.</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        Menu <span aria-hidden="true">☰</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu">
+        <li><a href="index.html">Home</a></li>
+        <li>
+          <a class="active" href="hub.html" aria-current="page">
+            Retro Hub
+          </a>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <form class="header-search" action="hub.html" method="get" role="search">
+        <label class="sr-only" for="header-search">Search games</label>
+        <input id="header-search" name="q" type="search" placeholder="Search games">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="hub-intro panel">
+      <div>
+        <p class="eyebrow">CHOOSE YOUR ERA</p>
+        <h2>Browse the game vault</h2>
+        <p>
+          Open a decade to see the games, systems and ideas that defined it.
+        </p>
+      </div>
+
+      <label class="hub-search" for="game-search">
+        Find a game
+        <input id="game-search" type="search" placeholder="Try Pac-Man or Mario">
+      </label>
+
+      <p id="search-message" class="search-message" aria-live="polite"></p>
+    </section>
+
+    <section class="game-list" aria-label="Games by decade">
+      <details open>
+        <summary>1970s Games</summary>
+
+        <article
+          class="game-card"
+          id="game-galaxian"
+          data-game-search="galaxian 1979 namco arcade"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/galaxian.jpg"
+            data-modal-title="Galaxian (1979)"
+          >
+            <img src="assets/images/galaxian.jpg" alt="Galaxian logo">
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Galaxian <span>(1979)</span></h3>
+            <p class="meta">Namco | Arcade</p>
+            <p>
+              Colourful aliens broke away from formation and dive-bombed the
+              player. Galaxian helped make space shooters a classic arcade
+              genre.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-pong"
+          data-game-search="pong 1972 atari arcade console"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/pong.png"
+            data-modal-title="Pong (1972)"
+          >
+            <img src="assets/images/pong.png" alt="Pong game card">
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Pong <span>(1972)</span></h3>
+            <p class="meta">Atari | Arcade and Home Console</p>
+            <p>
+              One of the earliest commercially successful video games. Its
+              simple two-paddle design helped bring electronic games into homes.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-space-invaders"
+          data-game-search="space invaders 1978 taito arcade"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/space-invaders.png"
+            data-modal-title="Space Invaders (1978)"
+          >
+            <img
+              src="assets/images/space-invaders.png"
+              alt="Space Invaders game card"
+            >
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Space Invaders <span>(1978)</span></h3>
+            <p class="meta">Taito | Arcade</p>
+            <p>
+              Players moved left and right to defend Earth from rows of
+              descending aliens. It became one of the defining arcade games
+              of the 1970s.
+            </p>
+          </div>
+        </article>
+      </details>
+
+      <details open>
+        <summary>1980s Games</summary>
+
+        <article
+          class="game-card"
+          id="game-pacman"
+          data-game-search="pac-man pacman 1980 namco arcade"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/pacman logo.webp"
+            data-modal-title="Pac-Man (1980)"
+          >
+            <img src="assets/images/pacman logo.webp" alt="Pac-Man logo">
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Pac-Man <span>(1980)</span></h3>
+            <p class="meta">Namco | Arcade</p>
+            <p>
+              Eat every dot, avoid Blinky, Pinky, Inky and Clyde, then use a
+              power pellet to turn the tables on the ghosts.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-donkey-kong"
+          data-game-search="donkey kong 1981 nintendo arcade"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/donkey-kong.png"
+            data-modal-title="Donkey Kong (1981)"
+          >
+            <img
+              src="assets/images/donkey-kong.png"
+              alt="Donkey Kong game card"
+            >
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Donkey Kong <span>(1981)</span></h3>
+            <p class="meta">Nintendo | Arcade</p>
+            <p>
+              Jumpman, later known as Mario, climbed construction sites to
+              rescue Pauline. It introduced characters who became important
+              to Nintendo's history.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-tetris"
+          data-game-search="tetris 1984 alexey pajitnov puzzle game"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/tetris.png"
+            data-modal-title="Tetris (1984)"
+          >
+            <img src="assets/images/tetris.png" alt="Tetris game card">
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Tetris <span>(1984)</span></h3>
+            <p class="meta">Alexey Pajitnov | Puzzle Game</p>
+            <p>
+              Falling blocks, clear lines and one more go. Tetris became a
+              worldwide favourite because its rules were easy to learn but
+              hard to master.
+            </p>
+          </div>
+        </article>
+      </details>
+
+      <details open>
+        <summary>1990s Games</summary>
+
+        <article
+          class="game-card"
+          id="game-sf2"
+          data-game-search="street fighter street fighter ii 1991 capcom arcade"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/street fighter 1991.png"
+            data-modal-title="Street Fighter II (1991)"
+          >
+            <img
+              src="assets/images/street fighter 1991.png"
+              alt="Street Fighter II logo"
+            >
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Street Fighter II <span>(1991)</span></h3>
+            <p class="meta">Capcom | Arcade</p>
+            <p>
+              Eight fighters, special moves and a queue of challengers made
+              Street Fighter II one of the biggest arcade games ever.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-mario64"
+          data-game-search="super mario mario 64 1996 nintendo n64"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/super mario 64 logo.png"
+            data-modal-title="Super Mario 64 (1996)"
+          >
+            <img
+              src="assets/images/super mario 64 logo.png"
+              alt="Super Mario 64 logo"
+            >
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Super Mario 64 <span>(1996)</span></h3>
+            <p class="meta">Nintendo | N64</p>
+            <p>
+              Mario's first big 3D adventure showed players how fun movement
+              and exploration could be in a new dimension.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-zelda"
+          data-game-search="zelda ocarina of time 1998 nintendo n64"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/tloz ocarina.webp"
+            data-modal-title="The Legend of Zelda: Ocarina of Time (1998)"
+          >
+            <img
+              src="assets/images/tloz ocarina.webp"
+              alt="The Legend of Zelda: Ocarina of Time logo"
+            >
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Ocarina of Time <span>(1998)</span></h3>
+            <p class="meta">Nintendo | N64</p>
+            <p>
+              Hyrule in 3D, a time-travelling story and Z-targeting made this
+              adventure a favourite for many players.
+            </p>
+          </div>
+        </article>
+      </details>
+
+      <details open>
+        <summary>2000s Games</summary>
+
+        <article
+          class="game-card"
+          id="game-re4"
+          data-game-search="resident evil 4 re4 2005 capcom gamecube"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/resident evil 4 logo.png"
+            data-modal-title="Resident Evil 4 (2005)"
+          >
+            <img
+              src="assets/images/resident evil 4 logo.png"
+              alt="Resident Evil 4 logo"
+            >
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Resident Evil 4 <span>(2005)</span></h3>
+            <p class="meta">Capcom | GameCube</p>
+            <p>
+              Its over-the-shoulder camera and precise aiming changed survival
+              horror and influenced action games for years.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-wii-sports"
+          data-game-search="wii sports 2006 nintendo wii sports game"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/wii-sports.png"
+            data-modal-title="Wii Sports (2006)"
+          >
+            <img src="assets/images/wii-sports.png" alt="Wii Sports game card">
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Wii Sports <span>(2006)</span></h3>
+            <p class="meta">Nintendo | Wii</p>
+            <p>
+              Simple motion controls made tennis, bowling and boxing easy to
+              understand for new players and families.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="game-card"
+          id="game-minecraft"
+          data-game-search="minecraft 2009 mojang pc xbox playstation building"
+        >
+          <button
+            class="game-image-button"
+            type="button"
+            data-modal-image="assets/images/minecraft.png"
+            data-modal-title="Minecraft (2009)"
+          >
+            <img src="assets/images/minecraft.png" alt="Minecraft game card">
+            <span>View image</span>
+          </button>
+
+          <div>
+            <h3>Minecraft <span>(2009)</span></h3>
+            <p class="meta">Mojang | PC and Consoles</p>
+            <p>
+              Players can build, explore and create their own adventures in a
+              world made from blocks.
+            </p>
+          </div>
+        </article>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="game-modal" class="game-modal" aria-labelledby="modal-title">
+    <button class="modal-close" type="button" aria-label="Close image">
+      &times;
+    </button>
+    <img id="modal-image" src="" alt="">
+    <h2 id="modal-title"></h2>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>
+      Retro Realm &copy; 2026 |
+      <a href="contact.html">Suggest a game</a>
+    </p>
+    <p class="footer-note">
+      Unofficial fan project. Game names, images and logos belong to their
+      respective owners.
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

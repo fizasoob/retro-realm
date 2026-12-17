@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Retro Realm with a classic game suggestion.">
+  <title>Retro Realm | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="top-strip">CONTACT THE ARCADE - PLAYER 2 HAS ENTERED</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="assets/retro-logo.png" alt="Retro Realm pixel art logo">
+      </a>
+
+      <div>
+        <p class="eyebrow">SEND A TRANSMISSION</p>
+        <h1>Contact</h1>
+        <p class="tagline">
+          Have a game suggestion? Send us a message.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        Menu <span aria-hidden="true">☰</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hub.html">Retro Hub</a></li>
+        <li>
+          <a class="active" href="contact.html" aria-current="page">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+      <form class="header-search" action="hub.html" method="get" role="search">
+        <label class="sr-only" for="header-search">Search games</label>
+        <input id="header-search" name="q" type="search" placeholder="Search games">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <main id="main-content" class="contact-layout">
+    <section class="panel">
+      <p class="eyebrow">PLAYER FEEDBACK</p>
+      <h2>Send a suggestion</h2>
+      <p>
+        Tell us about a classic game, feature or article you would like to see.
+      </p>
+
+      <form id="suggest-form" novalidate>
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            minlength="2"
+            autocomplete="name"
+          >
+          <small class="error-message">
+            Please enter at least 2 characters.
+          </small>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Your email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+          >
+          <small class="error-message">
+            Please enter a valid email address.
+          </small>
+        </div>
+
+        <div class="form-field">
+          <label for="suggestion">Game or feature suggestion</label>
+          <input
+            id="suggestion"
+            name="suggestion"
+            type="text"
+            required
+            minlength="3"
+          >
+          <small class="error-message">
+            Please enter a suggestion.
+          </small>
+        </div>
+
+        <div class="form-field">
+          <label for="message">
+            Message <span id="count">0/300</span>
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            maxlength="300"
+            rows="6"
+          ></textarea>
+        </div>
+
+        <label class="consent">
+          <input
+            id="privacy-consent"
+            name="privacy-consent"
+            type="checkbox"
+            required
+          >
+          I have read the
+          <a href="#privacy-policy">privacy notice</a>.
+        </label>
+
+        <button class="button" type="submit">Send message</button>
+        <button class="button secondary" type="reset">Clear</button>
+
+        <p
+          id="form-message"
+          class="form-message"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </form>
+    </section>
+
+    <aside class="panel socials">
+      <p class="eyebrow">KEEP EXPLORING</p>
+      <h2>Useful links</h2>
+      <p>
+        Visit official game publishers and follow gaming news online.
+      </p>
+
+      <a
+        class="social-link"
+        href="https://www.instagram.com/nintendoamerica/"
+        target="_blank"
+        rel="noopener"
+      >
+        <img src="assets/images/INSTA LOGO.webp" alt="Instagram">
+        Nintendo America on Instagram
+      </a>
+
+      <a
+        class="social-link"
+        href="https://www.youtube.com/@NintendoAmerica"
+        target="_blank"
+        rel="noopener"
+      >
+        <img src="assets/images/YOUTUBE LOGO.webp" alt="YouTube">
+        Nintendo America on YouTube
+      </a>
+
+      <a
+        class="social-link"
+        href="https://x.com/NintendoAmerica"
+        target="_blank"
+        rel="noopener"
+      >
+        <img src="assets/images/TWT LOGO.webp" alt="X/Twitter">
+        Nintendo America on X
+      </a>
+
+      <p class="guestbook">
+        Thanks for helping us keep the arcade alive!
+      </p>
+    </aside>
+
+    <section class="panel legal-information" id="privacy-policy">
+      <p class="eyebrow">PRIVACY AND OWNERSHIP</p>
+
+      <h2>Privacy notice</h2>
+
+      <p>
+        This contact form is a website demonstration. It does not send your
+        details to a server, save them in a database or use them for marketing.
+      </p>
+
+      <p>
+        Your name and email are used only to demonstrate how a suggestion form
+        works. Please do not enter passwords, payment details or other
+        sensitive information.
+      </p>
+
+      <p>
+        If this website is connected to a real email service in the future,
+        the privacy notice would need to be updated to explain who receives
+        the information, how long it is kept and how users can ask for it to
+        be deleted.
+      </p>
+
+      <h2 id="disclaimer">Games and logos disclaimer</h2>
+
+      <p>
+        Retro Realm is an unofficial educational fan project. Game titles,
+        characters, images and logos belong to their respective copyright and
+        trademark owners. This website is not connected with or endorsed by
+        Nintendo, Capcom, Namco, Atari, Mojang or any other game company
+        mentioned.
+      </p>
+
+      <p>
+        Images should only be used where permission, licensing or educational
+        use allows it. The website does not claim ownership of third-party
+        material.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Retro Realm &copy; 2026 |
+      <a href="hub.html">Return to the game hub</a> |
+      <a href="#privacy-policy">Privacy notice</a>
+    </p>
+
+    <p class="footer-note">
+      Unofficial fan project. Game names, images and logos belong to their
+      respective owners.
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
